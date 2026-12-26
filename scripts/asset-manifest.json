@@ -1,0 +1,170 @@
+[
+  {
+    "name": "portrait",
+    "page": 1,
+    "image": 0,
+    "width": 1500,
+    "height": 2000
+  },
+  {
+    "name": "lrt-part-one",
+    "page": 2,
+    "image": 0,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "lrt-part-two",
+    "page": 2,
+    "image": 1,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "luxury-one",
+    "page": 3,
+    "image": 0,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "luxury-two",
+    "page": 3,
+    "image": 1,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-profile",
+    "page": 4,
+    "image": 0,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-commit",
+    "page": 4,
+    "image": 1,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-fox-one",
+    "page": 5,
+    "image": 0,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-fox-two",
+    "page": 5,
+    "image": 1,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-racer",
+    "page": 5,
+    "image": 2,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-bouncy-one",
+    "page": 5,
+    "image": 3,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-bouncy-two",
+    "page": 5,
+    "image": 4,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-opening-reel",
+    "page": 6,
+    "image": 0,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "ua-opening-store",
+    "page": 6,
+    "image": 1,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "name": "ua-opening-community",
+    "page": 6,
+    "image": 2,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "name": "ua-combine-group",
+    "page": 7,
+    "image": 0,
+    "width": 1800,
+    "height": 1438
+  },
+  {
+    "name": "ua-combine-athlete",
+    "page": 7,
+    "image": 1,
+    "width": 1133,
+    "height": 1696
+  },
+  {
+    "name": "ua-combine-reel",
+    "page": 7,
+    "image": 2,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "tabi-apple",
+    "page": 8,
+    "image": 0,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "tabi-spotify",
+    "page": 8,
+    "image": 1,
+    "width": 524,
+    "height": 1080
+  },
+  {
+    "name": "tabi-youtube",
+    "page": 9,
+    "image": 0,
+    "width": 1440,
+    "height": 857
+  },
+  {
+    "name": "tabi-social-one",
+    "page": 9,
+    "image": 1,
+    "width": 350,
+    "height": 720
+  },
+  {
+    "name": "tabi-social-two",
+    "page": 9,
+    "image": 2,
+    "width": 350,
+    "height": 720
+  },
+  {
+    "name": "tabi-social-three",
+    "page": 9,
+    "image": 3,
+    "width": 350,
+    "height": 720
+  }
+]

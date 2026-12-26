@@ -1,0 +1,17 @@
+{
+  "width": 1080,
+  "height": 1620,
+  "fps": 30,
+  "seconds": 10,
+  "frames": 300,
+  "source": [
+    1440,
+    2160
+  ],
+  "antialias": "Derivative-based frequency limiting plus offline Lanczos supersampling",
+  "encoding": "H.264 High Profile, yuv420p, CRF 17, 6 Mbps cap, faststart",
+  "desktop_bytes": 1857946,
+  "mobile_bytes": 931455,
+  "decoded_first_frame_psnr_db": 43.57,
+  "validation": "Both delivery videos fully decoded without errors"
+}

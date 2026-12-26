@@ -1,0 +1,21 @@
+{
+  "width": 1440,
+  "height": 2160,
+  "fps": 30,
+  "seconds": 10,
+  "source": [
+    1800,
+    2700
+  ],
+  "normal_zoom_detail_target": [
+    900,
+    1350
+  ],
+  "desktop_bytes": 3628903,
+  "mobile_bytes": 1554375,
+  "psnr_db": 43.94,
+  "validation": "Both videos fully decoded without errors; compatible level metadata verified with identical decoded frame hashes",
+  "loop": "Same fluid equations and 10-second periodic movement as v2",
+  "antialias": "Display-scale derivative filtering, Lanczos supersampling, 0.24px finish",
+  "encoding": "H.264 High Level 5.0, yuv420p, CRF 15, faststart"
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="650" viewBox="0 0 820 650" fill="none">
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#dce2d8" stroke-width="1"/>
+      <path d="M17 18h2m-1-1v2" stroke="#cbd4c5" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade"><stop offset=".08" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="edge"><rect width="820" height="650" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="820" height="650" fill="url(#grid)" mask="url(#edge)"/>
+</svg>

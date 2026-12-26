@@ -1,0 +1,11 @@
+{
+  "width": 720,
+  "height": 1080,
+  "fps": 24,
+  "seconds": 12,
+  "frames": 288,
+  "bytes": 586283,
+  "renderer": "Offline NumPy pigment advection; single-thread H.264 encoding",
+  "loop": "Periodic sine/cosine parameters over one full cycle; endpoint not duplicated",
+  "antialias": "Offline Gaussian prefilter, sigma 0.45; full decode verified"
+}
