@@ -3,10 +3,11 @@ import type { ReactNode } from 'react';
 import InkArtwork from './components/InkArtwork';
 import LiquidBackdrop from './components/LiquidBackdrop';
 import PlatformLink from './components/PlatformLink';
+import { publicAsset } from './publicAsset';
 import useSectionNavigation from './useSectionNavigation';
 import { podcastEmbeds, projects, uaCategories, type Project } from './content';
 
-const asset = (name: string) => '/images/' + name + '.webp';
+const asset = (name: string) => publicAsset('images/' + name + '.webp');
 const sectionIds = ['cover', 'about', 'selected-work', 'social-stories', 'luxury-week', 'under-armour', 'tabi-talks', 'contact'];
 
 function Star({ className = '' }: { className?: string }) {
@@ -135,15 +136,15 @@ function App() {
                   <li>Community & brand engagement</li>
                 </ul>
               </div>
-              <a href="/asad-maula-azran-portfolio.pdf" className="text-link" download>Download the portfolio <span className="pdf-label" aria-hidden="true">PDF</span></a>
+              <a href={publicAsset('asad-maula-azran-portfolio.pdf')} className="text-link" download>Download the portfolio <span className="pdf-label" aria-hidden="true">PDF</span></a>
             </div>
           </div>
         </section>
 
         <div className="brand-strip" aria-label="Selected experience">
           <span>EXPERIENCE</span>
-          <img className="brand-zalora" src="/images/brand-zalora.svg" alt="ZALORA" width="150" height="21" loading="lazy" /><Star />
-          <img className="brand-ua" src="/images/brand-under-armour.svg" alt="Under Armour" width="76" height="45" loading="lazy" /><Star />
+          <img className="brand-zalora" src={publicAsset('images/brand-zalora.svg')} alt="ZALORA" width="150" height="21" loading="lazy" /><Star />
+          <img className="brand-ua" src={publicAsset('images/brand-under-armour.svg')} alt="Under Armour" width="76" height="45" loading="lazy" /><Star />
           <span className="brand-tabi">Tabi Talks</span>
         </div>
 
@@ -179,7 +180,7 @@ function App() {
             </a>
             <a className="archive-card archive-tabi" href="#tabi-talks">
               <div className="archive-image">
-                <img className="tabi-cover" src="/images/tabi-cover.jpg" alt="" width="600" height="600" loading="lazy" />
+                <img className="tabi-cover" src={publicAsset('images/tabi-cover.jpg')} alt="" width="600" height="600" loading="lazy" />
                 <span className="card-index">TT / PODCAST</span>
               </div>
               <div className="card-caption"><h3>Tabi Talks</h3><span>PODCAST & SOCIAL CONTENT</span></div>
@@ -285,7 +286,7 @@ function App() {
             </div>
             <div className="tabi-collage">
               <figure className="tabi-issue tabi-show-cover">
-                <img src="/images/tabi-cover.jpg" alt="Official Tabi Talks podcast cover" width="600" height="600" loading="lazy" />
+                <img src={publicAsset('images/tabi-cover.jpg')} alt="Official Tabi Talks podcast cover" width="600" height="600" loading="lazy" />
               </figure>
               <figure className="tabi-fashion">
                 <img src={asset('tabi-fashion')} alt="Tabi Talks coverage of ETHEREAL by Amni" loading="lazy" />

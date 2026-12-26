@@ -1,4 +1,5 @@
 import { memo, useEffect, useRef } from 'react';
+import { publicAsset } from '../publicAsset';
 
 /** A pre-rendered local H.264 loop; no fluid shapes are animated in the browser. */
 function LiquidBackdrop() {
@@ -20,9 +21,9 @@ function LiquidBackdrop() {
       const play = visible && !scrolling && !document.hidden && !reducedMotion.matches;
       element.dataset.motion = play ? 'playing' : 'still';
       if (play) {
-        const source = smallScreen.matches
-          ? '/media/ink-flow-mobile-v3.mp4'
-          : '/media/ink-flow-desktop-v3.mp4';
+        const source = publicAsset(smallScreen.matches
+          ? 'media/ink-flow-mobile-v3.mp4'
+          : 'media/ink-flow-desktop-v3.mp4');
         if (video.getAttribute('src') !== source || element.dataset.failed === 'true') {
           delete element.dataset.failed;
           video.src = source;
@@ -70,7 +71,7 @@ function LiquidBackdrop() {
 
   return (
     <div ref={host} className="liquid-backdrop liquid-video" aria-hidden="true" data-renderer="video">
-      <video ref={player} muted loop playsInline preload="none" poster="/media/ink-flow-poster-v3.webp" tabIndex={-1} />
+      <video ref={player} muted loop playsInline preload="none" poster={publicAsset('media/ink-flow-poster-v3.webp')} tabIndex={-1} />
     </div>
   );
 }

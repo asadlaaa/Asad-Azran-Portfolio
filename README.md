@@ -22,6 +22,10 @@ npm run preview
 
 The production files are written to `dist/`. For Netlify, use `npm run build` as the build command and `dist` as the publish directory.
 
+## GitHub Pages
+
+In **Settings → Pages**, select **GitHub Actions** as the source. Then run **Publish portfolio to GitHub Pages** from the Actions tab. After setup, pushes to `main` publish updates automatically.
+
 ## Update the portfolio
 
 - Project content and links live in `src/content.ts`.
